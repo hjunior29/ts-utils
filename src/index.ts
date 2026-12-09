@@ -25,6 +25,7 @@ export { rangeInts } from './range_ints';
 export { removeSuffix } from './remove_suffix';
 export { reverseString } from './reverse_string';
 export { rotateInts } from './rotate_ints';
+export { rotateString } from './rotate_string';
 export { slugify } from './slugify';
 export { sumDigits } from './sum_digits';
 export { takeInts } from './take_ints';

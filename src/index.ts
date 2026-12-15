@@ -10,6 +10,7 @@ export { factorial } from './factorial';
 export { fibonacci } from './fibonacci';
 export { flattenInts } from './flatten_ints';
 export { frequenciesInts } from './frequencies_ints';
+export { gcd } from './gcd';
 export { hammingDistance } from './hamming_distance';
 export { intersectionInts } from './intersection_ints';
 export { isBlank } from './is_blank';

@@ -13,6 +13,7 @@ export { frequenciesInts } from './frequencies_ints';
 export { gcd } from './gcd';
 export { hammingDistance } from './hamming_distance';
 export { intersectionInts } from './intersection_ints';
+export { isAscii } from './is_ascii';
 export { isBlank } from './is_blank';
 export { isPalindrome } from './is_palindrome';
 export { isPrime } from './is_prime';

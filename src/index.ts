@@ -22,6 +22,7 @@ export { isSortedInts } from './is_sorted_ints';
 export { levenshteinDistance } from './levenshtein_distance';
 export { maskString } from './mask_string';
 export { meanInts } from './mean_ints';
+export { minMaxInts } from './min_max_ints';
 export { normalizeWhitespace } from './normalize_whitespace';
 export { padLeft } from './pad_left';
 export { padRight } from './pad_right';

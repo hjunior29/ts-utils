@@ -9,6 +9,7 @@ export { dropInts } from './drop_ints';
 export { escapeHtml } from './escape_html';
 export { factorial } from './factorial';
 export { fibonacci } from './fibonacci';
+export { firstNonBlank } from './first_non_blank';
 export { flattenInts } from './flatten_ints';
 export { frequenciesInts } from './frequencies_ints';
 export { gcd } from './gcd';

@@ -5,6 +5,7 @@ export { commonSuffix } from './common_suffix';
 export { countLines } from './count_lines';
 export { countOccurrences } from './count_occurrences';
 export { deduplicateInts } from './deduplicate_ints';
+export { differenceInts } from './difference_ints';
 export { dropInts } from './drop_ints';
 export { escapeHtml } from './escape_html';
 export { factorial } from './factorial';

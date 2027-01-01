@@ -1,4 +1,5 @@
 export { binarySearchInts } from './binary_search_ints';
+export { chunkInts } from './chunk_ints';
 export { clampInt } from './clamp_int';
 export { commonPrefix } from './common_prefix';
 export { commonSuffix } from './common_suffix';
